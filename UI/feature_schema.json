@@ -1,0 +1,15 @@
+{
+  "features": [
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "std_r",
+    "std_g",
+    "std_b"
+  ],
+  "task": "classification",
+  "class_names": [
+    "cat",
+    "dog"
+  ]
+}
